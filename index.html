@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salad Maker</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Salad Maker</h1>
+    <div class="game-container">
+        <div class="ingredients">
+            <h2>Ingredients</h2>
+            <div class="ingredient" data-ingredient="tomato" draggable="true">Tomato</div>
+            <div class="ingredient" data-ingredient="chicken" draggable="true">Chicken</div>
+            <div class="ingredient" data-ingredient="lettuce" draggable="true">Lettuce</div>
+            <div class="ingredient" data-ingredient="beans" draggable="true">Beans</div>
+            <div class="ingredient" data-ingredient="tuna" draggable="true">Tuna</div>
+            <div class="ingredient" data-ingredient="carrots" draggable="true">Carrots</div>
+            <div class="ingredient" data-ingredient="cucumbers" draggable="true">Cucumbers</div>
+            <div class="ingredient" data-ingredient="apple" draggable="true">Apple</div>
+            <div class="ingredient" data-ingredient="cheese" draggable="true">Cheese</div>
+            <div class="ingredient" data-ingredient="croutons" draggable="true">Croutons</div>
+            <div class="ingredient" data-ingredient="olives" draggable="true">Olives</div>
+        </div>
+        <div class="salad-bowl-area">
+            <h2>Salad Bowl</h2>
+            <div class="salad-bowl" id="salad-bowl"></div>
+            <button id="finish-button">Finish Salad</button>
+        </div>
+    </div>
+    <div id="result"></div>
+    <script src="script.js"></script>
+</body>
+</html>
